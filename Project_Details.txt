@@ -1,0 +1,12 @@
+
+Title: AI-Based Waste Segregation Assistant for Sustainable Waste Management
+SDG: 12 - Responsible Consumption and Production
+
+Problem:
+Improper waste segregation leads to pollution and reduced recycling.
+
+Solution:
+An AI assistant classifies waste and recommends disposal methods.
+
+Technologies:
+IBM Granite, NLP, Prompt Engineering, AI Classification.
